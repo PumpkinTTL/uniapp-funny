@@ -8,7 +8,10 @@
       "Bash(git commit:*)",
       "Bash(git branch:*)",
       "Bash(git remote add:*)",
-      "Bash(git push:*)"
+      "Bash(git push:*)",
+      "Bash(git remote remove:*)",
+      "Bash(tree:*)",
+      "Bash(git remote get-url:*)"
     ],
     "deny": [],
     "ask": []
